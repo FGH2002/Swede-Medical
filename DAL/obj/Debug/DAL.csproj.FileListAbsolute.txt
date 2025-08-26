@@ -1,0 +1,6 @@
+D:\Franco Hourcade\Capas clase uno\DAL\bin\Debug\DAL.dll
+D:\Franco Hourcade\Capas clase uno\DAL\bin\Debug\DAL.pdb
+D:\Franco Hourcade\Capas clase uno\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\Franco Hourcade\Capas clase uno\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\Franco Hourcade\Capas clase uno\DAL\obj\Debug\DAL.dll
+D:\Franco Hourcade\Capas clase uno\DAL\obj\Debug\DAL.pdb

@@ -1,0 +1,14 @@
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\Capas clase uno.exe.config
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\Capas clase uno.exe
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\Capas clase uno.pdb
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\BLL.dll
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\DAL.dll
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\BLL.pdb
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\bin\Debug\DAL.pdb
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\Capas_clase_uno.Properties.Resources.resources
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\GUI.csproj.Up2Date
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\Capas clase uno.exe
+D:\Franco Hourcade\Capas clase uno\Capas clase uno\obj\Debug\Capas clase uno.pdb
